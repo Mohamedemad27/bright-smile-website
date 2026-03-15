@@ -91,7 +91,7 @@ function HeroSection({
             <div className="flex items-center gap-2">
               <StarRating value={Math.round(doctor.rating)} size={16} />
               <span className="text-sm text-white/80">
-                {doctor.rating.toFixed(1)} ({doctor.total_reviews})
+                {Number(doctor.rating).toFixed(1)} ({doctor.total_reviews})
               </span>
             </div>
           </div>
@@ -243,7 +243,7 @@ function ServicesSection({
           >
             <span className="text-sm text-text-primary">{svc.name}</span>
             <span className="text-sm font-semibold text-primary">
-              ${svc.price.toFixed(2)}
+              ${Number(svc.price).toFixed(2)}
             </span>
           </div>
         ))}

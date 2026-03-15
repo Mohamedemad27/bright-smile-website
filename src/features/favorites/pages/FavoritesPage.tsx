@@ -69,7 +69,7 @@ function FavoriteDoctorCard({ doctor }: { doctor: Doctor }) {
         <div className="flex items-center justify-center gap-1 mt-1">
           <StarRating value={Math.round(doctor.rating)} size={14} />
           <span className="text-xs text-text-secondary">
-            {doctor.rating.toFixed(1)}
+            {Number(doctor.rating).toFixed(1)}
           </span>
         </div>
       </div>

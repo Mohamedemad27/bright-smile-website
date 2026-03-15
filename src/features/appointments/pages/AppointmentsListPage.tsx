@@ -82,7 +82,7 @@ function AppointmentCard({
       {/* Footer: price + cancel */}
       <div className="flex items-center justify-between pt-2 border-t border-border-default">
         <span className="text-sm font-semibold text-primary">
-          ${appointment.total_price.toFixed(2)}
+          ${Number(appointment.total_price).toFixed(2)}
         </span>
 
         {isActive && (

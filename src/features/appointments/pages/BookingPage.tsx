@@ -170,7 +170,7 @@ export default function BookingPage() {
                   label={svc.name}
                 />
                 <span className="text-sm font-semibold text-primary shrink-0 ms-3">
-                  ${svc.price.toFixed(2)}
+                  ${Number(svc.price).toFixed(2)}
                 </span>
               </div>
             </Card>
@@ -245,7 +245,7 @@ export default function BookingPage() {
           {t("booking.total", { defaultValue: "Total Price" })}
         </span>
         <span className="text-xl font-bold text-primary font-heading">
-          ${totalPrice.toFixed(2)}
+          ${Number(totalPrice).toFixed(2)}
         </span>
       </Card>
 
