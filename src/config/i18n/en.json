@@ -1,0 +1,316 @@
+{
+  "nav": {
+    "home": "Home",
+    "aiScan": "AI Scan",
+    "services": "Services",
+    "profile": "Profile",
+    "doctors": "Doctors",
+    "appointments": "Appointments",
+    "favorites": "Favorites",
+    "medicalHistory": "Medical History",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "security": "Security",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Log In",
+    "register": "Create Account",
+    "otp": "Verify OTP",
+    "2fa": "Two-Factor Authentication",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign Up",
+    "signIn": "Sign In",
+    "orContinueWith": "Or continue with",
+    "google": "Continue with Google",
+    "otpSent": "A verification code has been sent to your email.",
+    "enterOtp": "Enter the 6-digit code",
+    "resendOtp": "Resend Code",
+    "enter2faCode": "Enter the code from your authenticator app",
+    "verifyEmail": "Verify Your Email",
+    "registerSuccess": "Account created successfully! Please verify your email."
+  },
+  "home": {
+    "greeting": "Hello, {{name}}!",
+    "heroTitle": "Your Smile, Our Priority",
+    "heroSubtitle": "AI-powered dental care at your fingertips",
+    "dailyTip": "Daily Tip",
+    "chatbotTitle": "Chat with Smilix AI",
+    "upcomingAppointment": "Upcoming Appointment",
+    "topDoctors": "Top Doctors",
+    "bookFirst": "Book Your First Appointment",
+    "noUpcoming": "No upcoming appointments",
+    "seeAll": "See All",
+    "quickActions": "Quick Actions"
+  },
+  "doctors": {
+    "title": "Doctors",
+    "searchPlaceholder": "Search doctors...",
+    "specialty": "Specialty",
+    "rating": "Rating",
+    "experience": "{{years}} years experience",
+    "consultationFee": "Consultation Fee",
+    "bookAppointment": "Book Appointment",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "reviews": "{{count}} reviews",
+    "noResults": "No doctors found",
+    "allSpecialties": "All Specialties"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive dental care for the whole family",
+    "duration": "{{minutes}} min",
+    "priceRange": "Price Range",
+    "learnMore": "Learn More",
+    "bookNow": "Book Now"
+  },
+  "appointments": {
+    "title": "Appointments",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "cancelled": "Cancelled",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "completed": "Completed",
+    "cancel": "Cancel Appointment",
+    "reschedule": "Reschedule",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "confirmBooking": "Confirm Booking",
+    "bookingSuccess": "Appointment booked successfully!",
+    "cancelConfirm": "Are you sure you want to cancel this appointment?",
+    "noAppointments": "No appointments yet",
+    "type": {
+      "checkup": "Checkup",
+      "cleaning": "Cleaning",
+      "consultation": "Consultation",
+      "treatment": "Treatment"
+    }
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorite doctors yet",
+    "emptySubtitle": "Tap the heart icon on a doctor's card to add them here",
+    "added": "Added to favorites",
+    "removed": "Removed from favorites"
+  },
+  "medicalHistory": {
+    "title": "Medical History",
+    "empty": "No medical records found",
+    "emptySubtitle": "Your medical records will appear here after your visits",
+    "viewDetails": "View Details",
+    "attachments": "Attachments",
+    "recordType": "Record Type"
+  },
+  "security": {
+    "title": "Security",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "twoFactor": "Two-Factor Authentication",
+    "enable2fa": "Enable 2FA",
+    "disable2fa": "Disable 2FA",
+    "scanQr": "Scan this QR code with your authenticator app",
+    "enterCode": "Enter Verification Code",
+    "passwordChanged": "Password changed successfully",
+    "2faEnabled": "Two-factor authentication enabled",
+    "2faDisabled": "Two-factor authentication disabled"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "personalInfo": "Personal Information",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "notificationPreferences": "Notification Preferences",
+    "emailNotifications": "Email Notifications",
+    "pushNotifications": "Push Notifications",
+    "smsNotifications": "SMS Notifications",
+    "profileUpdated": "Profile updated successfully",
+    "language": "Language",
+    "darkMode": "Dark Mode",
+    "appearance": "Appearance"
+  },
+  "aiScan": {
+    "title": "AI Dental Scan",
+    "subtitle": "Take a photo of your teeth for instant AI analysis",
+    "takePhoto": "Take Photo",
+    "uploadPhoto": "Upload Photo",
+    "analyzing": "Analyzing your scan...",
+    "results": "Scan Results",
+    "history": "Scan History",
+    "disclaimer": "This AI scan is for informational purposes only and does not replace a professional dental examination.",
+    "tryAgain": "Scan Again"
+  },
+  "chatbot": {
+    "title": "Smilix AI",
+    "subtitle": "Your dental health assistant",
+    "placeholder": "Ask me anything about dental health...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "welcome": "Hi! I'm Smilix AI, your dental health assistant. How can I help you today?",
+    "error": "Sorry, something went wrong. Please try again."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications",
+    "emptySubtitle": "You're all caught up!",
+    "markAllRead": "Mark all as read"
+  },
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "doctors": "Doctors",
+      "testimonials": "Testimonials",
+      "login": "Log In",
+      "signUp": "Get Started"
+    },
+    "hero": {
+      "badge": "AI-Powered Dental Care",
+      "title": "Your Smile Deserves",
+      "titleHighlight": "The Best Care",
+      "subtitle": "Book appointments with top dentists, get AI-powered dental analysis, and manage your oral health — all in one platform.",
+      "cta": "Get Started Free",
+      "ctaSecondary": "Learn More",
+      "trust1": "1,000+ Happy Patients",
+      "trust2": "Verified Dentists",
+      "trust3": "AI-Powered Analysis",
+      "cardTitle": "Smart Dental Care",
+      "cardSubtitle": "AI meets dentistry",
+      "floatCard1Title": "Verified Doctors",
+      "floatCard1Sub": "All dentists are certified",
+      "floatCard2Title": "AI Scan Ready",
+      "floatCard2Sub": "Instant dental analysis"
+    },
+    "features": {
+      "label": "Features",
+      "title": "Why Choose Smilix?",
+      "subtitle": "Everything you need for better dental health, powered by cutting-edge technology.",
+      "aiScan": {
+        "title": "AI Dental Scan",
+        "description": "Take a photo of your teeth and get instant AI-powered analysis and recommendations."
+      },
+      "chatbot": {
+        "title": "Smart Chatbot",
+        "description": "Get instant answers to your dental questions from our AI-powered dental assistant."
+      },
+      "booking": {
+        "title": "Easy Booking",
+        "description": "Book appointments with top-rated dentists in just a few taps. Simple and fast."
+      },
+      "history": {
+        "title": "Medical History",
+        "description": "Keep track of your complete dental history and share it with your care team."
+      },
+      "reviews": {
+        "title": "Doctor Reviews",
+        "description": "Read verified patient reviews and ratings to find the perfect dentist for you."
+      },
+      "tips": {
+        "title": "Health Tips",
+        "description": "Receive daily dental health tips and personalized care recommendations."
+      }
+    },
+    "howItWorks": {
+      "label": "How It Works",
+      "title": "Get Started in 4 Simple Steps",
+      "subtitle": "From sign-up to your bright smile, we make dental care effortless.",
+      "register": {
+        "title": "Create Account",
+        "description": "Sign up in seconds with your email or Google account."
+      },
+      "findDoctor": {
+        "title": "Find Your Doctor",
+        "description": "Browse top-rated dentists by specialty, rating, and availability."
+      },
+      "book": {
+        "title": "Book Appointment",
+        "description": "Pick a date and time that works for you. Confirm with one tap."
+      },
+      "smile": {
+        "title": "Bright Smile",
+        "description": "Visit your dentist and enjoy professional dental care."
+      }
+    },
+    "doctors": {
+      "label": "Our Doctors",
+      "title": "Meet Our Top Dentists",
+      "subtitle": "Trusted professionals with years of experience and outstanding patient reviews.",
+      "reviews": "reviews",
+      "cta": "View All Doctors"
+    },
+    "testimonials": {
+      "label": "Testimonials",
+      "title": "What Our Patients Say",
+      "subtitle": "Real stories from real patients who transformed their dental care experience.",
+      "t1": {
+        "quote": "Smilix made finding a great dentist so easy. The booking process was seamless and the AI scan feature is incredible!",
+        "treatment": "Orthodontic Treatment"
+      },
+      "t2": {
+        "quote": "I love how I can track my dental history and get reminders. The chatbot answered all my questions before my visit.",
+        "treatment": "Dental Cleaning"
+      },
+      "t3": {
+        "quote": "The best dental care platform I've used. The doctors are amazing and the app is beautifully designed.",
+        "treatment": "Cosmetic Dentistry"
+      }
+    },
+    "stats": {
+      "doctors": "Expert Dentists",
+      "patients": "Happy Patients",
+      "appointments": "Appointments Booked",
+      "satisfaction": "Satisfaction Rate"
+    },
+    "cta": {
+      "title": "Ready to Transform Your Dental Care?",
+      "subtitle": "Join thousands of patients who trust Smilix for their dental health. Sign up today and experience the future of dental care.",
+      "button": "Get Started Free"
+    },
+    "footer": {
+      "about": "Smilix is an AI-powered dental care platform that connects patients with top dentists, offering smart booking, dental analysis, and comprehensive oral health management.",
+      "quickLinksTitle": "Quick Links",
+      "features": "Features",
+      "doctors": "Doctors",
+      "howItWorks": "How It Works",
+      "testimonials": "Testimonials",
+      "legalTitle": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contactTitle": "Contact",
+      "copyright": "All rights reserved."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "noResults": "No results found",
+    "emptyState": "Nothing here yet",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordsDoNotMatch": "Passwords do not match"
+  }
+}
